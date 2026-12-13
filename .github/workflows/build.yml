@@ -51,7 +51,7 @@ jobs:
         run: ls -lh app/build/outputs/apk/debug/
 
       - name: Upload APK artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: gitlike-debug-apk
           path: app/build/outputs/apk/debug/*.apk
